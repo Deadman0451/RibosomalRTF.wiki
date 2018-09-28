@@ -15,7 +15,7 @@ The `fontTable` property contains an array of `Font` objects representing fonts 
 The `listTable` property contains an array of `List` objects representing list entries in an RTF document's list table. For more information on `List` objects and their `ListLevel` contents, see the Class: List page.
 
 ### listOverrideTable [Array]
-The `listOverrideTable` property contains an array of 'ListOverride` objects representing list override entries in an RTF document's list override table. For more information on `ListOverride` objects, see the Class: ListOverride page.
+The `listOverrideTable` property contains an array of `ListOverride` objects representing list override entries in an RTF document's list override table. For more information on `ListOverride` objects, see the Class: ListOverride page.
 
 ### style [Object]
 The `style` property contains an object in which any and all document-level styling properties are stored.

@@ -7,7 +7,7 @@ RibosomalRTF works in two parts—the small subunit and the large subunit. Simil
 This design is largely based upon the structure used here: [rtf-parser](https://github.com/iarna/rtf-parser).
 
 ## How do I use it?
-RibosomalRTF exports three functions for use: parseString, parseFile, and parseStream. Each returns a promise with the document object.
+RibosomalRTF exports three functions: parseString, parseFile, and parseStream. Each returns a promise with the document object.
 ```javascript
 const RibosomalRTF = require("RibosomalRTF");
 

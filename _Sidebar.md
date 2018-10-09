@@ -6,7 +6,7 @@
     * [List](https://github.com/EndaHallahan/RibosomalRTF/wiki/Class:-List)
     * [ListOverride](https://github.com/EndaHallahan/RibosomalRTF/wiki/Class:-ListOverride)
 
-### Content Types
+### Content Groups
 * [*About Content Types*](https://github.com/EndaHallahan/RibosomalRTF/wiki/About-Content-Types)
 * [paragraph](https://github.com/EndaHallahan/RibosomalRTF/wiki/paragraph)
 * [text](https://github.com/EndaHallahan/RibosomalRTF/wiki/text)

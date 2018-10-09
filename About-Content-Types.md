@@ -1,4 +1,4 @@
-Content Groups (that is, the objects contained within the `RTFDoc.contents`) come in a variety of flavors. For convenience, every content object has a `type` property which designates what kind of group it represents. It is heavily recommended that groups be differentiated and handled according to their type property, rather than their actual class type or content. The various types are listed below this document in the sidebar.
+Content Groups (that is, the objects contained within `RTFDoc.contents`) come in a variety of flavors. For convenience, every content object has a `type` property which designates what kind of group it represents. It is heavily recommended that groups be differentiated and handled according to their type property, rather than their actual class type or content. The various types are listed below this document in the sidebar.
 
 All content types posses the following basic properties:
 ### style [Object]

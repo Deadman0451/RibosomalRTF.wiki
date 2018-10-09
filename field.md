@@ -8,7 +8,7 @@ The field group's `content` property contains the field's textual content as a s
 Fields have two special attributes, listed below.
 * **fieldtype [String]**
 
-The `fieldtype` attribute contains a string designation what kind of information the field represents. These are given in all caps, and a full list of values can be found in the RTF specification. As an example, a hyperlink will have a fieldtype of `HYPERLINK`.
+The `fieldtype` attribute contains a string designating the type of information the field represents. These are given in all caps, and a full list of values can be found in the RTF specification. As an example, a hyperlink will have a fieldtype of `HYPERLINK`.
 
 * **fieldvalue [String]**
 

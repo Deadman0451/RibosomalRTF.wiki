@@ -20,3 +20,6 @@ RibosomalRTF.parseFile("./example.rtf").then(obj => ...);
 //parseStream - takes a bytestream; returns a promise.
 RibosomalRTF.parseStream(myStream).then(obj => ...);
 ```
+
+## Is it done yet?
+**No!** But you can help us get it done sooner by making a pull request, picking something from the RTF Specification that looks interesting, and adding support for it.

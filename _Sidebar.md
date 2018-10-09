@@ -1,4 +1,4 @@
-[Home](https://github.com/EndaHallahan/RibosomalRTF/wiki)
+# [RibosomalRTF](https://github.com/EndaHallahan/RibosomalRTF/wiki)
 
 ### Document and Properties
 * [RTFDoc](https://github.com/EndaHallahan/RibosomalRTF/wiki/Class:-RTFDoc)
@@ -7,6 +7,11 @@
     * [ListOverride](https://github.com/EndaHallahan/RibosomalRTF/wiki/Class:-ListOverride)
 
 ### Content Types
-* [About content Types](https://github.com/EndaHallahan/RibosomalRTF/wiki/About-Content-Types)
-* [Field](https://github.com/EndaHallahan/RibosomalRTF/wiki/Class:-Field)
-* [Picture](https://github.com/EndaHallahan/RibosomalRTF/wiki/Class:-Picture)
+* [*About Content Types*](https://github.com/EndaHallahan/RibosomalRTF/wiki/About-Content-Types)
+* [paragraph](https://github.com/EndaHallahan/RibosomalRTF/wiki/paragraph)
+* [text](https://github.com/EndaHallahan/RibosomalRTF/wiki/text)
+* [listitem](https://github.com/EndaHallahan/RibosomalRTF/wiki/listitem)
+* [listtext](https://github.com/EndaHallahan/RibosomalRTF/wiki/listtext)
+* [field](https://github.com/EndaHallahan/RibosomalRTF/wiki/field)
+* [picture](https://github.com/EndaHallahan/RibosomalRTF/wiki/picture)
+* [fragment](https://github.com/EndaHallahan/RibosomalRTF/wiki/fragment)

@@ -2,9 +2,8 @@ Content Groups (that is, the objects contained within `RTFDoc.contents`) come in
 
 All content types posses the following basic properties:
 ### style [Object]
-The style property contains an object representing styling information for the group.
+The style property contains an object representing styling information for the group. Group-specific style properties will be covered in their respective group type's documentation.
 ### attributes [Object]
-The `attributes` property contains an object representing additional information about (or traits of) the group. Group-specific attributes will be included in their respective group type's documentation.
+The `attributes` property contains an object representing additional information about (or traits of) the group. Group-specific attributes will be covered in their respective group type's documentation.
 ### type [String]
-The `type` property identifies what type of group an `RTFGroup` object is.
-    
+The `type` property identifies what type of group an `RTFGroup` object is. Types are always strings, and are presented in all lowercase.

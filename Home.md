@@ -22,4 +22,4 @@ RibosomalRTF.parseStream(myStream).then(obj => ...);
 ```
 
 ## Is it done yet?
-**No!** But you can help us get it done sooner by making a pull request, picking something from the RTF Specification that looks interesting, and adding support for it.
+**No!** But you can help us get it done sooner by making a pull request, picking something from the RTF Specification that looks interesting, and adding support for it. Or, if writing documentation is more your thing, by contributing to our wiki here on Github.

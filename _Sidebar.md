@@ -2,6 +2,8 @@
 
 ### Document and Properties
 * [RTFDoc](https://github.com/EndaHallahan/RibosomalRTF/wiki/Class:-RTFDoc)
+    * [Document Style Properties](https://github.com/EndaHallahan/RibosomalRTF/wiki/Document-Style-Properties)
+    * [Document Attributes](https://github.com/EndaHallahan/RibosomalRTF/wiki/Document-Attributes)
     * [Font](https://github.com/EndaHallahan/RibosomalRTF/wiki/Class:-Font)
     * [List](https://github.com/EndaHallahan/RibosomalRTF/wiki/Class:-List)
     * [ListOverride](https://github.com/EndaHallahan/RibosomalRTF/wiki/Class:-ListOverride)

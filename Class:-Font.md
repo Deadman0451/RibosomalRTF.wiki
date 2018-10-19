@@ -15,6 +15,6 @@ The `attributes` property contains additional information about the font.
 | `charset` | | Int | The font's character set. |
 | `alternate` | | Str | An alternate font to use if the specified font is not available. |
 | `panose` | | Str | A 10-byte Panose 1 number corresponding to the font's properties. |
-| `taggedname` | | Str | Defines the nontagged name of a font. |
+| `taggedName` | | Str | Defines the nontagged name of a font. |
 | `pitch` | | Int | The font's pitch. |
 | `bias` | | Int | The font's bias, used to differentiate between two fonts when a character can exist in either a non-East Asian or East Asian font. |
